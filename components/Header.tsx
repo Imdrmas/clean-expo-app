@@ -1,7 +1,8 @@
 import React from "react";
-import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
+import { View, Text, StyleSheet, Pressable, I18nManager } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import Colors from "../constants/Colors"; // adjust path if needed
+import Colors from "../constants/Colors";
+import { useColorScheme } from "@/hooks/use-color-scheme";
 
 interface HeaderProps {
   title: string;
@@ -18,23 +19,50 @@ export function Header({
   rightIcon,
   onRightPress,
 }: HeaderProps) {
+  const colorScheme = useColorScheme();
+  const theme = Colors[colorScheme === "dark" ? "dark" : "light"];
+  const isRTL = I18nManager.isRTL;
+
   return (
-    <View style={styles.container}>
-      <View style={styles.leftContainer}>
+    <View
+      style={[
+        styles.container,
+        { backgroundColor: theme.background, borderBottomColor: theme.border },
+      ]}
+    >
+      {/* LEFT */}
+      <View style={styles.sideContainer}>
         {showBack && (
-          <TouchableOpacity onPress={onBack} style={styles.backButton}>
-            <Ionicons name="arrow-back" size={24} color={Colors.light.tint} />
-          </TouchableOpacity>
+          <Pressable onPress={onBack} style={styles.iconButton}>
+            <Ionicons
+              name={isRTL ? "arrow-forward" : "arrow-back"}
+              size={24}
+              color={theme.tint}
+            />
+          </Pressable>
         )}
       </View>
 
-      <Text style={styles.title}>{title}</Text>
+      {/* TITLE */}
+      <Text
+        style={[
+          styles.title,
+          {
+            color: theme.text,
+            textAlign: "center",
+          },
+        ]}
+        numberOfLines={1}
+      >
+        {title}
+      </Text>
 
-      <View style={styles.rightContainer}>
+      {/* RIGHT */}
+      <View style={styles.sideContainer}>
         {rightIcon && (
-          <TouchableOpacity onPress={onRightPress} style={styles.rightButton}>
-            <Ionicons name={rightIcon} size={24} color={Colors.light.tint} />
-          </TouchableOpacity>
+          <Pressable onPress={onRightPress} style={styles.iconButton}>
+            <Ionicons name={rightIcon} size={24} color={theme.tint} />
+          </Pressable>
         )}
       </View>
     </View>
@@ -46,31 +74,21 @@ const styles = StyleSheet.create({
     height: 60,
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
     paddingHorizontal: 16,
-    backgroundColor: Colors.light.background,
     borderBottomWidth: 1,
-    borderBottomColor: Colors.light.border,
   },
-  leftContainer: {
+  sideContainer: {
     width: 40,
-    alignItems: "flex-start",
-  },
-  rightContainer: {
-    width: 40,
-    alignItems: "flex-end",
+    alignItems: "center",
+    justifyContent: "center",
   },
   title: {
+    flex: 1,
     fontSize: 18,
     fontWeight: "600",
-    color: Colors.light.text,
-    textAlign: "center",
-    flex: 1,
   },
-  backButton: {
-    padding: 4,
-  },
-  rightButton: {
-    padding: 4,
+  iconButton: {
+    padding: 6,
+    borderRadius: 20,
   },
 });

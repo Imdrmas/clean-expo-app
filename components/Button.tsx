@@ -1,5 +1,5 @@
 import React from "react";
-import { TouchableOpacity, Text, StyleSheet } from "react-native";
+import { Pressable, Text, StyleSheet } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import Colors from "../constants/Colors"; // adjust path if needed
 
@@ -18,8 +18,7 @@ export function Button({
 }: ButtonProps) {
   if (variant === "primary") {
     return (
-      <TouchableOpacity
-        activeOpacity={0.8}
+      <Pressable
         onPress={onPress}
         disabled={disabled}
         style={[styles.button, disabled && styles.disabledWrapper]}
@@ -38,16 +37,15 @@ export function Button({
             {title}
           </Text>
         </LinearGradient>
-      </TouchableOpacity>
+      </Pressable>
     );
   }
 
   return (
-    <TouchableOpacity
+    <Pressable
       style={[styles.button, styles[variant], disabled && styles.disabled]}
       onPress={onPress}
       disabled={disabled}
-      activeOpacity={0.7}
     >
       <Text
         style={[
@@ -62,7 +60,7 @@ export function Button({
       >
         {title}
       </Text>
-    </TouchableOpacity>
+    </Pressable>
   );
 }
 

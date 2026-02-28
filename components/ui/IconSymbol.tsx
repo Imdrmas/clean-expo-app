@@ -1,5 +1,5 @@
 import { SymbolView, SymbolViewProps, SymbolWeight } from "expo-symbols";
-import { StyleProp, ViewStyle, Platform } from "react-native";
+import { StyleProp, ViewStyle, Platform, I18nManager } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 
 export function IconSymbol({
@@ -9,6 +9,7 @@ export function IconSymbol({
   style,
   weight = "regular",
   fallbackName,
+  autoMirror = false, // 👈 new prop
 }: {
   name: SymbolViewProps["name"];
   size?: number;
@@ -16,8 +17,14 @@ export function IconSymbol({
   style?: StyleProp<ViewStyle>;
   weight?: SymbolWeight;
   fallbackName?: keyof typeof Ionicons.glyphMap;
+  autoMirror?: boolean;
 }) {
-  // On iOS, use SF Symbols
+  const isRTL = I18nManager.isRTL;
+
+  const transformStyle =
+    autoMirror && isRTL ? { transform: [{ scaleX: -1 }] } : undefined;
+
+  // iOS → SF Symbols
   if (Platform.OS === "ios") {
     return (
       <SymbolView
@@ -30,14 +37,20 @@ export function IconSymbol({
             width: size,
             height: size,
           },
+          transformStyle,
           style,
         ]}
       />
     );
   }
 
-  // On Android/Web, use Ionicons as fallback
+  // Android/Web → Ionicons
   return (
-    <Ionicons name={fallbackName || "help-outline"} size={size} color={color} />
+    <Ionicons
+      name={fallbackName || "help-outline"}
+      size={size}
+      color={color}
+      style={transformStyle}
+    />
   );
 }

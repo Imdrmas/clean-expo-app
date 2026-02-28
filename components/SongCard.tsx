@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, Image, TouchableOpacity, StyleSheet } from "react-native";
+import { View, Text, Image, Pressable, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import Colors from "../constants/Colors"; // adjust path
 
@@ -33,7 +33,7 @@ export function SongCard({
   };
 
   return (
-    <TouchableOpacity style={styles.container} onPress={onPress}>
+    <Pressable style={styles.container} onPress={onPress}>
       {song.coverArt ? (
         <Image source={{ uri: song.coverArt }} style={styles.coverArt} />
       ) : (
@@ -60,16 +60,16 @@ export function SongCard({
       <View style={styles.rightContainer}>
         <Text style={styles.duration}>{formatDuration(song.duration)}</Text>
         {onMenuPress && (
-          <TouchableOpacity onPress={onMenuPress} style={styles.menuButton}>
+          <Pressable onPress={onMenuPress} style={styles.menuButton}>
             <Ionicons
               name="ellipsis-vertical"
               size={20}
               color={Colors.light.icon}
             />
-          </TouchableOpacity>
+          </Pressable>
         )}
       </View>
-    </TouchableOpacity>
+    </Pressable>
   );
 }
 
