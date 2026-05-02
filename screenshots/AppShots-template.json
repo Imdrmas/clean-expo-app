@@ -1,0 +1,418 @@
+{
+  "screenshots": [
+    {
+      "id": 1,
+      "title": {
+        "text": "🇸🇩 كل نغم السودان في مكان واحد 🎧🔥",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.7,
+        "position": {
+          "x": 0.6,
+          "y": 8.2
+        }
+      },
+      "subtitle": {
+        "text": "🎶 أغاني | 📝 كلمات | ❤️ إحساس",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.55,
+        "position": {
+          "x": 0,
+          "y": 12.4
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 0
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.74,
+          "position": {
+            "x": 29.1,
+            "y": 26
+          },
+          "frame": "real",
+          "rotate": -15,
+          "image": "blob:https://www.appshots.top/2faa9fb1-200c-4201-bdac-c2c7a15bb080"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": {
+        "text": "🎵 اكتشف أشهر الأغاني السودانية",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.55,
+        "position": {
+          "x": 0,
+          "y": 5.1
+        }
+      },
+      "subtitle": {
+        "text": "",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.3,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 24.3
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.86,
+          "position": {
+            "x": -13.7,
+            "y": 6.6
+          },
+          "frame": "real",
+          "rotate": 16,
+          "image": "blob:https://www.appshots.top/1768251f-2390-4006-aa7a-1cb4dd6308db"
+        },
+        {
+          "scale": 0.74,
+          "position": {
+            "x": -74.6,
+            "y": 26
+          },
+          "rotate": -15,
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/45e729e7-ba54-4d17-8a1d-0ef8a2923a35"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": {
+        "text": "▶️ استمع بجودة عالية وسلاسة",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.53,
+        "position": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      "subtitle": {
+        "text": "استمتع بالطرب السوداني الاصيل",
+        "style": {
+          "color": "#999090",
+          "fontWeight": "normal"
+        },
+        "scale": -0.57,
+        "position": {
+          "x": 0,
+          "y": 5.1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 39.2
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/edd71e49-b42d-424d-921e-c1511db1724e"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": {
+        "text": "📝 كلمات الأغاني بين يديك",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.18,
+        "position": {
+          "x": 0,
+          "y": 2.4
+        }
+      },
+      "subtitle": {
+        "text": "تصميم عصري وسهل الاستخدام",
+        "style": {
+          "color": "#999090",
+          "fontWeight": "normal"
+        },
+        "scale": -0.46,
+        "position": {
+          "x": 0,
+          "y": 4
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 63.9
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/4e66341f-2685-4aaa-aca0-16ebb921fb79"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": {
+        "text": "❤️ احفظ أغانيك المفضلة بسهولة",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.5,
+        "position": {
+          "x": 0,
+          "y": 6.1
+        }
+      },
+      "subtitle": {
+        "text": "",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.3,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 89.8
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/78464f15-06a7-4d3c-ab86-39c84646987a"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": {
+        "text": " ➕انشاء قوائم التشغيل الخاصة بك",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.5,
+        "position": {
+          "x": 0,
+          "y": 6.1
+        }
+      },
+      "subtitle": {
+        "text": "",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.3,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 89.8
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/29250930-7322-43ee-8cac-33c2ccfa8985"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": {
+        "text": "🔍 ابحث بسهولة وسرعة",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.5,
+        "position": {
+          "x": 0,
+          "y": 6.1
+        }
+      },
+      "subtitle": {
+        "text": "",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.3,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 89.8
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/c3e9bfb4-aa27-44b2-a0f0-4ff92692e0e4"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": {
+        "text": "🔥 أفضل تطبيق للأغاني السودانية 🎧",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "bold",
+          "lineHeight": 1.1
+        },
+        "scale": -0.67,
+        "position": {
+          "x": 0,
+          "y": 6.1
+        }
+      },
+      "subtitle": {
+        "text": "",
+        "style": {
+          "color": "#ffffff",
+          "fontWeight": "normal"
+        },
+        "scale": -0.3,
+        "position": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "background": {
+        "type": "image",
+        "value": {
+          "url": "/backgrounds/1-0.png",
+          "x": 89.8
+        }
+      },
+      "screenshots": [
+        {
+          "scale": 0.9,
+          "position": {
+            "x": 0,
+            "y": 9.9
+          },
+          "frame": "real",
+          "image": "blob:https://www.appshots.top/89dcf528-4b22-42ad-b32c-a6c1e21751db"
+        }
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "name": "iPhone 14 Plus",
+      "type": "phone",
+      "platform": "iOS",
+      "width": 1284,
+      "height": 2778,
+      "diagonal": 6.7
+    },
+    {
+      "name": "iPad Pro 12.9-inch",
+      "type": "tablet",
+      "platform": "iPadOS",
+      "width": 2048,
+      "height": 2732,
+      "diagonal": 12.9
+    },
+    {
+      "name": "Google Pixel 3 XL",
+      "type": "phone",
+      "platform": "Android",
+      "width": 1440,
+      "height": 2960,
+      "diagonal": 6.3
+    },
+    {
+      "name": "Google Pixel Slate",
+      "type": "tablet",
+      "platform": "Android",
+      "width": 2000,
+      "height": 3000,
+      "diagonal": 12.3
+    }
+  ]
+}

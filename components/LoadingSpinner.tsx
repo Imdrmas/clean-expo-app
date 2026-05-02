@@ -13,7 +13,7 @@ export function LoadingSpinner({
   color,
   fullScreen = false,
 }: LoadingSpinnerProps) {
-  const spinnerColor = color || Colors.light.tint; // use app accent if no color passed
+  const spinnerColor = color || Colors.dark.tint; // use app accent if no color passed
 
   if (fullScreen) {
     return (
@@ -45,7 +45,7 @@ const styles = StyleSheet.create({
   },
   overlay: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: Colors.light.background,
+    backgroundColor: Colors.dark.background,
     opacity: 0.8, // semi-transparent overlay
   },
 });

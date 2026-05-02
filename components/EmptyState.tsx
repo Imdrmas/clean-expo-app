@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, StyleSheet } from "react-native";
+import { View, Text, StyleSheet, I18nManager } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import Colors from "../constants/Colors"; // adjust path if needed
 
@@ -14,16 +14,26 @@ export function EmptyState({
   title,
   message,
 }: EmptyStateProps) {
+  const isRTL = I18nManager.isRTL;
+
   return (
     <View style={styles.container}>
       <Ionicons
         name={icon}
         size={80}
-        color={Colors.light.tint} // modern accent color
+        color={Colors.dark.tint} // modern accent color
         style={styles.icon}
       />
-      <Text style={styles.title}>{title}</Text>
-      {message && <Text style={styles.message}>{message}</Text>}
+      <Text style={[styles.title, { textAlign: isRTL ? "right" : "center" }]}>
+        {title}
+      </Text>
+      {message && (
+        <Text
+          style={[styles.message, { textAlign: isRTL ? "right" : "center" }]}
+        >
+          {message}
+        </Text>
+      )}
     </View>
   );
 }
@@ -34,7 +44,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     padding: 40,
-    backgroundColor: Colors.light.background, // consistent background
+    backgroundColor: Colors.dark.background, // consistent background
   },
   icon: {
     marginBottom: 16,
@@ -42,14 +52,12 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 22,
     fontWeight: "700",
-    color: Colors.light.text, // main text color
-    textAlign: "center",
+    color: Colors.dark.text, // main text color
   },
   message: {
     fontSize: 16,
     fontWeight: "400",
-    color: Colors.light.icon, // slightly muted text
+    color: Colors.dark.icon, // slightly muted text
     marginTop: 8,
-    textAlign: "center",
   },
 });
